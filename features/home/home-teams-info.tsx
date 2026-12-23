@@ -36,7 +36,7 @@ const HomeTeamsInfo = ({ className, itemStyle }: HomeTeamsInfoProps) => {
       {
         img: 'https://pub.pbkrs.com/files/202307/QDVKrbamDMT3tKMz/brand-honors.png',
         title: i18n.t('features_home_home_teams_info_891149'),
-        desc: [i18n.t('features_home_home_teams_info_891150')],
+        desc: [i18n.t('features_home_home_teams_info_891150'), i18n.t('features_home_home_teams_info_891150_1')],
       },
       {
         img: 'https://assets.lbkrs.com/uploads/10cda85c-64dc-4262-8b3c-efd642f00f60/over100.png',
